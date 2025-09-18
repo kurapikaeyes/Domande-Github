@@ -1,0 +1,34 @@
+Derkach Oleksandr 4AI
+
+----------------------------------------------------------------------
+1. Cos'è GITHUB?
+
+GitHub è una piattaforma online che permette di salvare,
+condividere e collaborare su progetti di programmazione utilizzando Git
+(un sistema di controllo versione). Serve per gestire il codice,
+lavorare in team e tenere traccia di tutte le modifiche fatte ai file.
+----------------------------------------------------------------------
+
+2. Cosa significa Versioning?
+
+Il versioning è la gestione delle diverse versioni di un progetto.
+Grazie a Git possiamo registrare ogni modifica,
+tornare a una versione precedente se serve e vedere chi ha fatto cosa nel tempo.
+----------------------------------------------------------------------
+
+3. Cosa significa fare un Commit?
+
+Un commit è un’operazione con cui “salviamo” uno stato del progetto nel repository.
+Ogni commit ha un messaggio che descrive la modifica effettuata,
+così da avere una cronologia chiara delle evoluzioni del progetto.
+----------------------------------------------------------------------
+
+4. Cosa significa Fork e Branch?
+
+Fork è una copia di un repository (di solito di qualcun altro) nel proprio account GitHub.
+Serve per sperimentare o contribuire a un progetto senza toccare l’originale.
+
+Branch è un “ramo” del progetto. Permette di sviluppare nuove funzionalità
+o fare modifiche in parallelo senza rischiare di rompere
+il codice principale (di solito il branch main).
+----------------------------------------------------------------------
